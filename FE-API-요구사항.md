@@ -8,7 +8,7 @@
 
 GitHub Authorization Code 를 클라이언트 서버에 전달해서, jwt 를 받아오는 API 를 원합니다!
 
-`POST /api/auth`
+`POST /api/auth?code=""`
 
 ## Request Body
 
