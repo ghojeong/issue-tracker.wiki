@@ -3,3 +3,17 @@
 자신이 어떤 HTTP 요청으로, 어떤 응답을 받고 싶은지 적어주시면 노을이 그대로 만들어 드립니다!
 
 조회(GET), 추가(POST), 수정(PUT), 삭제(DELETE)
+
+# 로그인 API
+
+POST /api/auth
+
+## Request Body
+
+```txt
+{ code: "string" }
+```
+
+## Response
+
+{ token: "jwt_token" }
