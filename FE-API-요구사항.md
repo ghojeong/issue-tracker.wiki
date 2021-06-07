@@ -16,4 +16,6 @@ POST /api/auth
 
 ## Response
 
+```txt
 { token: "jwt_token" }
+```
