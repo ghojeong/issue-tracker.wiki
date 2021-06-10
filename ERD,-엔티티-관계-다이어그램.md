@@ -4,6 +4,14 @@
 대충대충 연필로 끄적여서 사진으로 찍어서 올리면 된다.
 
 
+`2021-06-10(목)`
+
+| ![image](https://user-images.githubusercontent.com/73760074/121494827-0c553700-ca14-11eb-823c-591c62a197f4.png) |![image](https://user-images.githubusercontent.com/73760074/121494851-124b1800-ca14-11eb-9605-1d9191630f1b.png) | ![image](https://user-images.githubusercontent.com/73760074/121494864-15de9f00-ca14-11eb-8e07-5b51c7159f52.png) |
+| :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
+| ![image](https://user-images.githubusercontent.com/73760074/121494898-1d05ad00-ca14-11eb-9063-0c1b8ead9079.png) | ![image](https://user-images.githubusercontent.com/73760074/121494917-21ca6100-ca14-11eb-8997-bfe9d0738f2c.png) |   ![image](https://user-images.githubusercontent.com/73760074/121494938-268f1500-ca14-11eb-800f-3c0e82c752ef.png)                                                              |
+|                                                           |                                                              |                                                              |
+
+
 `2021-06-09(수)`
 
 > assign이나 comment 같은 부가 요소 없이 요구 사항을 크게 보고 작성해봤습니다.
