@@ -6,6 +6,10 @@
 
 `2021-06-10(목)`
 
+- 협의된 API 컨벤션 : `🐪카멜 케이스`
+- 자체 회원가입 기능 포기
+- User의 email 필드는 프로젝트 진행 시 여유가 될 경우, 알림 시스템 구현을 위함
+
 | ![image](https://user-images.githubusercontent.com/73760074/121494827-0c553700-ca14-11eb-823c-591c62a197f4.png) |![image](https://user-images.githubusercontent.com/73760074/121494851-124b1800-ca14-11eb-9605-1d9191630f1b.png) | ![image](https://user-images.githubusercontent.com/73760074/121494864-15de9f00-ca14-11eb-8e07-5b51c7159f52.png) |
 | :----------------------------------------------------------: | :----------------------------------------------------------: | :----------------------------------------------------------: |
 | ![image](https://user-images.githubusercontent.com/73760074/121494898-1d05ad00-ca14-11eb-9063-0c1b8ead9079.png) | ![image](https://user-images.githubusercontent.com/73760074/121494917-21ca6100-ca14-11eb-8997-bfe9d0738f2c.png) |   ![image](https://user-images.githubusercontent.com/73760074/121494938-268f1500-ca14-11eb-800f-3c0e82c752ef.png)                                                              |
