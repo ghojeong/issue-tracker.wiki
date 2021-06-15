@@ -17,8 +17,8 @@ Repository: DB 데이터를 가져와서 Domain 객체 생성
 
 
 # 3. 일급 컬렉션을 사용한다.
- - https://jojoldu.tistory.com/412
  - 비즈니스에 종속적인 자료구조
  - 불변성 보장
  - 상태와 행위를 합칠 수 있음
  - 이름 있는 컬렉션
+ - https://jojoldu.tistory.com/412
