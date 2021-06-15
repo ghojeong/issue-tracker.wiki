@@ -1,3 +1,5 @@
+`2021-06-15(화)`
+
 # 1. domain 과 repository 는 dto 를 import 해서는 안된다.
 
 ```text
