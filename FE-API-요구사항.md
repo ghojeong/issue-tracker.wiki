@@ -21,3 +21,35 @@ GitHub Authorization Code 를 클라이언트 서버에 전달해서, jwt 를 �
 ```txt
 { token: "jwt_token" }
 ```
+
+
+# IssueList 조회
+
+IssueList page에 보여 줄 리스트
+
+`GET /api/issue?issueList=''`
+
+## Request Header
+
+```json
+Autorization: "Bearer ${jwt}"
+```
+
+
+## Response
+
+```json
+{ issueList: [{id: 1, title: 'title', content: 'content', ... }, {id: 2, title: 'title', content: 'content', ... }, ...] }
+```
+
+# Issue 작성
+
+사용자가 이슈를 작성하고, 완료 버튼을 눌렀을 때
+
+`POST /api/issue?issueAdd=''`
+
+## Request Body
+
+```json
+{ title: "title", content: "content", attachFile: '' }
+```
