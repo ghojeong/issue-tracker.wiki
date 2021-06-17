@@ -4,6 +4,11 @@
 
 조회(GET), 추가(POST), 수정(PUT), 삭제(DELETE)
 
+----
+
+### 포스트맨 API 문서 주소 : https://documenter.getpostman.com/view/14857650/TzeWHoES
+
+---
 
 # 이슈 리스트 조회
 # 📣 GET /api/web/issues?status=''&milestone=''&writer=''&created=``
