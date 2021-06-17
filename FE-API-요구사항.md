@@ -6,7 +6,7 @@
 
 -----
 
-# GET /api/ios/issues
+# GET /api/web/issues
 
 
 ```json
