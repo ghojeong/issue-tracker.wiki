@@ -1,3 +1,10 @@
+`2021-06-18(금)`
+
+# 1. DTO 안에는 List만 넣자.
+
+# 2. Domain 안에는 일급 컬렉션!
+
+
 `2021-06-15(화)`
 
 # 1. domain 과 repository 는 dto 를 import 해서는 안된다.
