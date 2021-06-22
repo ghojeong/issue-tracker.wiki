@@ -9,8 +9,9 @@
 ### 포스트맨 API 문서 주소 : https://documenter.getpostman.com/view/14857650/TzeWHoES
 
 ----
-# 이슈 생성 버튼 클릭시,
-# URL 설계는 아직 안됨.
+# 이슈 생성 버튼 클릭 시 요청하는 API
+## 담당자, 레이블, 마일스톤 리스트 정보를 제공해줌
+# 📣 GET /api/web/issues/form
 
 ```json
 
