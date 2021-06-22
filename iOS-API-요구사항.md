@@ -10,7 +10,7 @@
 
 ---
 
-# 이슈 리스트 조회
+# 이슈 리스트 조회 💥`수정일: 2021-06-22(화), issue, label 부분 변경됨.`💥
 # 📣 GET /api/web/issues?status=''&milestone=''&writer=''&created=``
 
 > 🖨 쿼리 스트링 (이슈 검색 필터링 조건), 💥 조건은 꼭 기입하지 않아도 됩니다.💥
@@ -31,224 +31,122 @@
             "milestone_info": {
                 "title": "마일스톤 제목1",
                 "description": "마일스톤 내용1",
-                "due_date": "2021-06-18T01:49:17.712"
+                "due_date": "2021-06-22T20:18:38.237"
             },
             "title": "열린 이슈 타이틀1",
             "content": "열린 이슈 설명1",
-            "status": true,
+            "status": "OPEN",
             "writer": {
-                "email": "honux@test.com",
-                "name": "호눅스",
-                "avatar_url": "http://testProfile.image.url"
+                "id": null,
+                "name": null,
+                "profile_image_url": null,
+                "emails": null
             },
-            "created_date_time": "2021-06-18T01:49:17.712",
-            "assignees": {
-                "users": [
-                    {
-                        "email": "k@test.com",
-                        "name": "K",
-                        "avatar_url": "http://testProfile.image.url"
-                    },
-                    {
-                        "email": "pyro@test.com",
-                        "name": "파이로",
-                        "avatar_url": "http://testProfile.image.url"
-                    }
-                ]
-            },
-            "labels": {
-                "labels": [
-                    {
-                        "id": 1,
-                        "title": "라벨 타이틀4",
-                        "description": "라벨 설명1",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    },
-                    {
-                        "id": 2,
-                        "title": "라벨 타이틀5",
-                        "description": "라벨 설명2",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    },
-                    {
-                        "id": 3,
-                        "title": "라벨 타이틀6",
-                        "description": "라벨 설명3",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    }
-                ]
-            }
+            "created_date_time": "2021-06-22T20:18:38.237",
+            "assignees": [
+                {
+                    "id": "noel",
+                    "name": "노을",
+                    "profile_image_url": "http://testProfile.image.url",
+                    "emails": [
+                        "a@neol.com",
+                        "b@neol.com"
+                    ]
+                },
+                {
+                    "id": "pyro",
+                    "name": "파이로",
+                    "profile_image_url": "http://testProfile.image.url",
+                    "emails": [
+                        "a@pyro.com",
+                        "b@pyro.com"
+                    ]
+                }
+            ],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "라벨 타이틀4",
+                    "description": "라벨 설명1",
+                    "background_color_hexa": "#FF0000",
+                    "text_color_hexa": "#000000"
+                },
+                {
+                    "id": 2,
+                    "title": "라벨 타이틀5",
+                    "description": "라벨 설명2",
+                    "background_color_hexa": "#FF0000",
+                    "text_color_hexa": "#000000"
+                },
+                {
+                    "id": 3,
+                    "title": "라벨 타이틀6",
+                    "description": "라벨 설명3",
+                    "background_color_hexa": "#FF0000",
+                    "text_color_hexa": "#000000"
+                }
+            ]
         },
         {
             "issue_id": 3,
             "milestone_info": {
                 "title": "마일스톤 제목2",
                 "description": "마일스톤 내용2",
-                "due_date": "2021-06-18T01:49:17.712"
+                "due_date": "2021-06-22T20:18:38.237"
             },
             "title": "열린 이슈 타이틀2",
             "content": "열린 이슈 설명2",
-            "status": true,
+            "status": "OPEN",
             "writer": {
-                "email": "honux@test.com",
-                "name": "호눅스",
-                "avatar_url": "http://testProfile.image.url"
+                "id": null,
+                "name": null,
+                "profile_image_url": null,
+                "emails": null
             },
-            "created_date_time": "2021-06-18T01:49:17.712",
-            "assignees": {
-                "users": [
-                    {
-                        "email": "k@test.com",
-                        "name": "K",
-                        "avatar_url": "http://testProfile.image.url"
-                    },
-                    {
-                        "email": "pyro@test.com",
-                        "name": "파이로",
-                        "avatar_url": "http://testProfile.image.url"
-                    }
-                ]
-            },
-            "labels": {
-                "labels": [
-                    {
-                        "id": 1,
-                        "title": "라벨 타이틀4",
-                        "description": "라벨 설명1",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    },
-                    {
-                        "id": 2,
-                        "title": "라벨 타이틀5",
-                        "description": "라벨 설명2",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    },
-                    {
-                        "id": 3,
-                        "title": "라벨 타이틀6",
-                        "description": "라벨 설명3",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    }
-                ]
-            }
-        },
-        {
-            "issue_id": 4,
-            "milestone_info": {
-                "title": "마일스톤 제목2",
-                "description": "마일스톤 내용2",
-                "due_date": "2021-06-18T01:49:17.712"
-            },
-            "title": "닫힌 이슈 타이틀1",
-            "content": "닫힌 이슈 설명",
-            "status": false,
-            "writer": {
-                "email": "honux@test.com",
-                "name": "호눅스",
-                "avatar_url": "http://testProfile.image.url"
-            },
-            "created_date_time": "2021-06-18T01:49:17.712",
-            "assignees": {
-                "users": [
-                    {
-                        "email": "k@test.com",
-                        "name": "K",
-                        "avatar_url": "http://testProfile.image.url"
-                    },
-                    {
-                        "email": "pyro@test.com",
-                        "name": "파이로",
-                        "avatar_url": "http://testProfile.image.url"
-                    }
-                ]
-            },
-            "labels": {
-                "labels": [
-                    {
-                        "id": 1,
-                        "title": "라벨 타이틀4",
-                        "description": "라벨 설명1",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    },
-                    {
-                        "id": 2,
-                        "title": "라벨 타이틀5",
-                        "description": "라벨 설명2",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    },
-                    {
-                        "id": 3,
-                        "title": "라벨 타이틀6",
-                        "description": "라벨 설명3",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    }
-                ]
-            }
-        },
-        {
-            "issue_id": 5,
-            "milestone_info": {
-                "title": "마일스톤 제목2",
-                "description": "마일스톤 내용2",
-                "due_date": "2021-06-18T01:49:17.712"
-            },
-            "title": "닫힌 이슈 타이틀2",
-            "content": "닫힌 이슈 설명",
-            "status": false,
-            "writer": {
-                "email": "honux@test.com",
-                "name": "호눅스",
-                "avatar_url": "http://testProfile.image.url"
-            },
-            "created_date_time": "2021-06-18T01:49:17.712",
-            "assignees": {
-                "users": [
-                    {
-                        "email": "k@test.com",
-                        "name": "K",
-                        "avatar_url": "http://testProfile.image.url"
-                    },
-                    {
-                        "email": "pyro@test.com",
-                        "name": "파이로",
-                        "avatar_url": "http://testProfile.image.url"
-                    }
-                ]
-            },
-            "labels": {
-                "labels": [
-                    {
-                        "id": 1,
-                        "title": "라벨 타이틀4",
-                        "description": "라벨 설명1",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    },
-                    {
-                        "id": 2,
-                        "title": "라벨 타이틀5",
-                        "description": "라벨 설명2",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    },
-                    {
-                        "id": 3,
-                        "title": "라벨 타이틀6",
-                        "description": "라벨 설명3",
-                        "background_color_hexa": "#FF0000",
-                        "text_color_hexa": "#000000"
-                    }
-                ]
-            }
+            "created_date_time": "2021-06-22T20:18:38.237",
+            "assignees": [
+                {
+                    "id": "noel",
+                    "name": "노을",
+                    "profile_image_url": "http://testProfile.image.url",
+                    "emails": [
+                        "a@neol.com",
+                        "b@neol.com"
+                    ]
+                },
+                {
+                    "id": "pyro",
+                    "name": "파이로",
+                    "profile_image_url": "http://testProfile.image.url",
+                    "emails": [
+                        "a@pyro.com",
+                        "b@pyro.com"
+                    ]
+                }
+            ],
+            "labels": [
+                {
+                    "id": 1,
+                    "title": "라벨 타이틀4",
+                    "description": "라벨 설명1",
+                    "background_color_hexa": "#FF0000",
+                    "text_color_hexa": "#000000"
+                },
+                {
+                    "id": 2,
+                    "title": "라벨 타이틀5",
+                    "description": "라벨 설명2",
+                    "background_color_hexa": "#FF0000",
+                    "text_color_hexa": "#000000"
+                },
+                {
+                    "id": 3,
+                    "title": "라벨 타이틀6",
+                    "description": "라벨 설명3",
+                    "background_color_hexa": "#FF0000",
+                    "text_color_hexa": "#000000"
+                }
+            ]
         }
     ]
 }
@@ -352,7 +250,7 @@
 ```
 
 
-# 이슈 생성 버튼 클릭 시 요청하는 API
+# 이슈 생성 버튼 클릭 시 요청하는 API 💥`추가일: 2021-06-22(화)`💥
 ## 담당자, 레이블, 마일스톤 리스트 정보를 제공해줌
 # 📣 GET /api/ios/issues/form
 
