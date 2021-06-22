@@ -11,7 +11,7 @@
 
 ---
 
-# 이슈 리스트 조회 💥`수정일: 2021-06-22(화), issue, label 부분 변경됨.`💥
+# 이슈 리스트 조회 💥`수정일: 2021-06-22(화), assignees, label 부분 변경됨.`💥
 # 📣 GET /api/web/issues?status=''&milestone=''&writer=''&created=``
 
 > 🖨 쿼리 스트링 (이슈 검색 필터링 조건), 💥 조건은 꼭 기입하지 않아도 됩니다.💥
