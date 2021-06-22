@@ -53,7 +53,7 @@
             }
         ]
     },
-  milestones: [
+  "milestones": [
       {
          "id" : 1,
          "milestone_info": {
