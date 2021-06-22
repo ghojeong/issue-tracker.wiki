@@ -14,8 +14,8 @@
 
 ```json
 {
-    assignees_dto: {
-    users: [
+    "assignees": {
+    "users": [
         {
             id: "noel",
             name: "노을",
@@ -36,8 +36,8 @@
         }
     ]
 	},
-    labels_dto: {
-    labels: [
+    "labels": {
+    "labels": [
         {
             id: 1,
             title: "라벨 타이틀4",
@@ -61,7 +61,7 @@
         }
     ]
     },
-  milestones: [
+  "milestones": [
       {
          "id" : 1,
          "milestone_info": {
