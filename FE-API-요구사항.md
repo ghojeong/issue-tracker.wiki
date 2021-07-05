@@ -894,3 +894,24 @@ Autorization: "Bearer ${jwt}"
 ```json
 { title: "title", content: "content", attachFile: '' }
 ```
+
+---
+
+# Wiki API 예시
+# API Document
+## 1. Issue
+#### 1-1. IssueList조회
+##### 요청 메서드와 URL
+| 요청 메서드 |       URL        |
+| :---------: | :--------------: |
+|    GET     | /api/web/issues?status=''&milestone=''&writer=''&created=`` |
+##### Request Body
+| 필드 이름 |  예시 값  |
+| :-------: | :-------: |
+|  userId   | scarecrow |
+| password  |   1234    |
+##### 설명
+* status: 이슈 상태(open, close, all) ✨ 조건이 없을 경우 기본 값은 all 입니다. ✨
+* milestone: 마일스톤 아이디, 닉네임? (정해야 함)
+* writer: 작성자 아이디, 닉네임?
+* created: 이슈 작성일
