@@ -1,3 +1,5 @@
+<img width="263" alt="스크린샷 2021-07-05 오후 10 59 07" src="https://user-images.githubusercontent.com/71919983/125109898-e5774700-e11e-11eb-8e51-265e1f4b64ad.png">
+
 # 📌 관련 링크
 - [웹 기획서](https://www.figma.com/proto/iOTGa5otAchVNyxqX6kjNI/FE_%EC%9D%B4%EC%8A%88%ED%8A%B8%EB%9E%98%EC%BB%A4?page-id=89:0&node-id=89:32&viewport=110,361,0.5&scaling=contain)
 - [웹 프로토타입](https://www.figma.com/file/iOTGa5otAchVNyxqX6kjNI/FE_%EC%9D%B4%EC%8A%88%ED%8A%B8%EB%9E%98%EC%BB%A4?node-id=32:243)
